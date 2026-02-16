@@ -1,0 +1,213 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[12].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[12].oneOf[7].use[3]!./src/app/dashboard/dashboard.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************/
+/* Dashboard title */
+.dashboard_title__16hVG {
+  color: #1e40af;
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+/* Logout button */
+.dashboard_logoutButton__YBR7L {
+  padding: 10px 20px;
+  background-color: #f87171;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  display: block;
+  margin: 30px auto 0 auto;
+}
+
+.dashboard_logoutButton__YBR7L:hover {
+  background-color: #ef4444;
+}
+
+/* User photo */
+.dashboard_userPhoto__zpiGA {
+  width: 120px;        
+  height: 120px;
+  border-radius: 50%;  
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 16px auto; 
+}
+
+/* Inputs inside Add Bookmark form */
+.dashboard_inputField__XTYph {
+  border: 2px solid #9f7aea;   
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 16px;
+  outline: none;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.dashboard_inputField__XTYph:focus {
+  border-color: #7c3aed;       
+  box-shadow: 0 0 8px rgba(124, 58, 237, 0.4); 
+}
+
+.dashboard_inputField__XTYph:hover {
+  border-color: #7c3aed;       
+}
+
+/* Add button */
+.dashboard_addButton__qj5pA {
+  background-color: #22c55e; 
+  color: white;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  display: block;
+  margin: 16px auto 0 auto; 
+}
+
+.dashboard_addButton__qj5pA:hover {
+  background-color: #16a34a;
+  transform: translateY(-2px);
+}
+
+/* Form row for two-column layout */
+.dashboard_formRow__1nua4 {
+  display: flex;
+  gap: 16px; 
+  width: 100%;
+}
+
+.dashboard_formRow__1nua4 input {
+  flex: 1 1; 
+}
+
+/* Center container */
+.dashboard_centerContainer__GmYCR {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Delete button */
+.dashboard_deleteButton__7cD0J {
+  background-color: #ef4444; 
+  color: white;
+  padding: 8px 16px;         
+  border: none;
+  border-radius: 8px;         
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.dashboard_deleteButton__7cD0J:hover {
+  background-color: #dc2626; 
+  transform: translateY(-1px);
+}
+
+/* Bookmark Box (wraps both title and URL) */
+.dashboard_bookmarkBox__4o7Yz {
+  display: inline-flex;       /* shrink to fit content */
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Title + Delete button row */
+.dashboard_bookmarkRow__3Ubi_ {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px; /* space between title and delete */
+}
+
+/* Bookmark Title */
+.dashboard_bookmarkTitle___BPOi {
+  font-weight: 600;
+  color: #7c3aed;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.dashboard_bookmarkTitle___BPOi:hover {
+  text-decoration: underline;
+}
+
+/* URL box */
+.dashboard_bookmarkUrl__UyDSy {
+  background-color: #f9fafb; 
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #374151;
+  word-break: break-all;
+  margin-top: 6px; /* small gap from title row */
+}
+/* dashboard.module.css */
+
+/* Center container for login page */
+.dashboard_loginContainer__Dcw3i {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px; /* space between heading and button */
+  padding: 20px;
+  background-color: #ffffff; /* optional white card background */
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Login heading */
+.dashboard_loginTitle__9jmf6 {
+  font-size: 2rem; /* 32px */
+  font-weight: bold;
+  color: #000000;
+  text-align: center;
+  margin: 0;
+}
+
+/* Google login button */
+.dashboard_googleButton__cHAP_ {
+  background-color: #2563eb; /* blue-600 */
+  color: #ffffff;
+  font-weight: 600;
+  padding: 12px 32px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard_googleButton__cHAP_:hover {
+  background-color: #1d4ed8; /* blue-700 */
+  transform: translateY(-2px);
+}
+
+/* Full screen background for login */
+.dashboard_loginPage__B9XQM {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f3f4f6; /* gray-100 */
+  font-family: Arial, sans-serif;
+}
+
